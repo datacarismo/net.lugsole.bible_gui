@@ -70,6 +70,7 @@ class Bible:
         copy.translationAbbreviation = self.translationAbbreviation
         copy.translationInformation = self.translationInformation
         copy.language = self.language
+        copy.right_to_left = self.right_to_left
         for book in self.books:
             ret = book.search_chapters(string)
             if ret is not None:
